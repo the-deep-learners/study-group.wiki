@@ -59,5 +59,5 @@ For sharing changes with an upstream fork, a very safe and commonly used practic
 
 Now go the homepage of your repo on GitHub, and click the **New pull request** button.  Then select your base and head forks and branches in the UI like so:
 
-[[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]]
+[[https://github.com/the-deep-learners/study-group|alt=pull_request]]
 
