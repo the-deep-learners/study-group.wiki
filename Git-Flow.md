@@ -61,3 +61,4 @@ Now go the homepage of your repo on GitHub, and click the **New pull request** b
 
 [[https://github.com/seanpquig/study-group/blob/master/wiki-resources/gitflow.png|alt=pull_request]]
 
+Click **Create pull request** which will prompt someone maintaining the upstream fork to review your changes and merge them into the upstream codebase.
