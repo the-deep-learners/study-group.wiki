@@ -1,5 +1,5 @@
 ### Working locally
-You should fork this repo.  Here is an example of [my fork](https://github.com/seanpquig/study-group). Next you should clone your fork locally to do your work.
+You should fork this repo.  Here is an example of [my fork](https://github.com/seanpquig/study-group).  Next you should clone your fork locally to do your work.
 
     $ git clone git@github.com:seanpquig/study-group.git
     Cloning into 'study-group'...
